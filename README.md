@@ -1,5 +1,14 @@
 # hive-ingestor-rfc
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-ingestor-rfc.svg)](https://clojars.org/io.github.hive-agi/hive-ingestor-rfc)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-ingestor-rfc)](https://cljdoc.org/d/io.github.hive-agi/hive-ingestor-rfc/CURRENT)
+[![release](https://github.com/hive-agi/hive-ingestor-rfc/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-ingestor-rfc/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 The IETF RFC series as a corpus for a hive ingestion pipeline.
 
 The pipeline owns chunking, embedding and the graph; this addon owns the
